@@ -1,0 +1,11 @@
+diff --git a/src/tracee/tracee.c b/src/tracee/tracee.c
+--- a/src/tracee/tracee.c
++++ b/src/tracee/tracee.c
+@@ -34,6 +34,7 @@
+ #include <inttypes.h>   /* PRI*, */
+ 
+ #include "tracee/tracee.h"
++#include "tracee/mem.h"
+ #include "tracee/reg.h"
+ #include "path/binding.h"
+ #include "syscall/sysnum.h"
